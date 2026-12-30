@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — ShortsBot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+    <main>
+      <h1>Privacy Policy</h1>
+      <p class="muted">Last updated: December 30, 2026</p>
+
+      <p>
+        <strong>ShortsBot</strong> is a private, single-user automation tool used exclusively by its
+        owner to upload videos to and read analytics from the owner's own YouTube channel. It is not
+        offered to the general public and does not collect personal data from external users.
+      </p>
+
+      <h2>Google &amp; YouTube Data Accessed</h2>
+      <p>
+        When authorized by the channel owner via Google OAuth 2.0, ShortsBot requests only the
+        following permissions:
+      </p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/youtube.upload</code> — to upload generated YouTube Shorts to the owner's channel.</li>
+        <li><code>https://www.googleapis.com/auth/yt-analytics.readonly</code> — to read video performance metrics (such as views, watch time, retention, likes, comments, and subscribers gained).</li>
+        <li><code>https://www.googleapis.com/auth/yt-analytics-monetary.readonly</code> — to read estimated revenue metrics for the owner's channel when available.</li>
+      </ul>
+
+      <h2>How Data Is Used &amp; Stored</h2>
+      <ul>
+        <li>OAuth credentials are stored securely as encrypted repository secrets solely to run the owner's automated workflows.</li>
+        <li>Video metadata and channel analytics snapshots are stored privately in the owner's repository database strictly to avoid duplicate uploads and improve future video scripts.</li>
+        <li>No Google user data is sold, shared, disclosed to third parties, or used for advertising or profiling.</li>
+      </ul>
+
+      <h2>Google API Services User Data Policy</h2>
+      <p>
+        ShortsBot's use and transfer to any other app of information received from Google APIs will
+        adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+        including the Limited Use requirements.
+      </p>
+
+      <h2>Revoking Access &amp; Deleting Data</h2>
+      <p>
+        Access can be revoked at any time from the owner's
+        <a href="https://myaccount.google.com/permissions">Google Account Permissions</a> page.
+        Stored credentials and analytics records can be removed by deleting the corresponding
+        repository secrets and database file.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        For privacy inquiries, contact
+        <a href="mailto:16singhrohan@gmail.com">16singhrohan@gmail.com</a>.
+      </p>
+    </main>
+    <footer>
+      <p>&copy; 2026 ShortsBot &middot; <a href="index.html">Home</a> &middot; <a href="terms.html">Terms of Service</a></p>
+    </footer>
+  </div>
+</body>
+</html>
